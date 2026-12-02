@@ -1,54 +1,35 @@
+## Customer Churn Prediction
 
-# Customer Churn Prediction
+A machine learning project that predicts whether a telecom customer is likely to leave a service (churn) based on their account information, service subscriptions, and usage-related attributes.
 
-## Overview
-A machine learning project that predicts whether
-a telecom customer is likely to leave the service.
+The project uses the **IBM Telco Customer Churn dataset** containing over 7,000 customer records to explore churn patterns, preprocess customer data, train classification models, and evaluate their ability to identify customers at risk of leaving.
 
-## Dataset
+### Project Highlights
+
+- Performed Exploratory Data Analysis (EDA) to understand customer behavior and identify patterns associated with churn.
+- Cleaned and prepared the dataset, including handling missing values and removing irrelevant features.
+- Applied feature preprocessing using `StandardScaler` for numerical features and `OneHotEncoder` for categorical features.
+- Built and compared three classification models:
+  - Logistic Regression
+  - Decision Tree
+  - Random Forest
+- Evaluated model performance using Accuracy, Precision, Recall, F1-score, Confusion Matrix, and ROC-AUC.
+- Experimented with different classification thresholds to study the trade-off between precision and recall.
+- Created an end-to-end Scikit-learn Pipeline combining preprocessing and model training.
+
+### Tech Stack
+
+- **Language:** Python
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+- **Environment:** Jupyter Notebook
+- **Model Persistence:** Joblib
+
+### Dataset
+
 IBM Telco Customer Churn dataset.
 
-## Technologies
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Joblib
+[Download dataset from Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 
-## Project Workflow
-1. Data cleaning
-2. Exploratory Data Analysis
-3. Feature encoding and scaling
-4. Logistic Regression
-5. Decision Tree
-6. Random Forest
-7. Model evaluation
-8. Threshold experimentation
-9. ML Pipeline
-10. Model persistence and prediction
+### Objective
 
-## Model Evaluation
-Include:
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- ROC-AUC
-- Confusion matrix
-
-## Key Findings
-Add the important churn patterns discovered
-during EDA and model interpretation.
-
-## How to Run
-1. Clone the repository.
-2. Install requirements.
-3. Open the Jupyter notebook.
-4. Run the notebook cells.
-
-## Future Improvements
-- Hyperparameter tuning
-- Cross-validation
-- Improved threshold selection
-- Streamlit deployment
+The objective is to use customer data to identify patterns associated with churn and build a classification model that can help businesses identify customers who may be at risk of leaving their services.
